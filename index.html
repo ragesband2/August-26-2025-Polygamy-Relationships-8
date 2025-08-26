@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #121212;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            color: #ff4444;
+            text-shadow: 0 0 10px rgba(255, 68, 68, 0.7);
+        }
+
+        .section {
+            margin-bottom: 50px;
+            padding: 20px;
+            background-color: rgba(30, 30, 30, 0.8);
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .clickable-text {
+            display: inline-block;
+            cursor: pointer;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .clickable-text:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .clickable-image {
+            width: 150px;
+            height: 150px;
+            margin: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            object-fit: cover;
+            filter: hue-rotate(0deg) saturate(100%);
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow: 0 0 10px rgba(255, 68, 68, 0.5);
+                filter: hue-rotate(0deg) saturate(100%);
+            }
+            to {
+                box-shadow: 0 0 25px rgba(255, 68, 68, 0.9);
+                filter: hue-rotate(180deg) saturate(150%);
+            }
+        }
+
+        .clickable-image:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(255, 68, 68, 1);
+        }
+
+        .message-log {
+            background-color: rgba(20, 20, 20, 0.9);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            min-height: 200px;
+            border-left: 4px solid #ff4444;
+        }
+
+        .audio-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #ff4444;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1000;
+        }
+
+        .audio-indicator.show {
+            opacity: 1;
+        }
+
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .timeline-item {
+            background-color: rgba(50, 50, 50, 0.7);
+            padding: 10px;
+            border-radius: 5px;
+            border-left: 3px solid #ff4444;
+        }
+
+        @media (max-width: 768px) {
+            .clickable-image {
+                width: 120px;
+                height: 120px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="audio-indicator">Playing AI Voice...</div>
+
+    <div class="container">
+        <h1>🔥 Polygamy Relationships 🔥</h1>
+
+        <!-- Main Message Section -->
+        <div class="section">
+            <p><span class="clickable-text" data-text="Ako si Kaya. Edad 30, may 100 jowa. Edad 40, may 1,000. Edad 50, may 1 milyon. Edad 60, may 1 trilyon. Edad 70-100, walang katapusang pambabae—matira matibay! Kasi ang mga ex ko ay mga ex-monogamy at ex-bigamy. Ano'ng hindi maka-move on? Marami ang masaya, kinonsulta ko, pero may iba pa naman. Basta, AKIN ANG AKIN. Hindi ako tanga! Kapag ex na, gawin mong tanga, iwan mo ang ex. Concubinage kami—patayin siya! Adultery (ex na may third party!)—hayop sila! Kaya ang mga ex ko, 10 years na, 10 ex ha! Matuto kang mangalahati, matuto kang mampikot, at matuto kang mangalunya. Ex ka, hindi kita mahal. Mahal ko si Polygamy! Marami ang masaya, walang kasal. Akin ang akin! Ex kinasal sa iba—ex-mono at ex-biga! Putangina mo! Polygamy kami! Marami akong nanay! Nakamove on ako sa ex—para break na tayo!">Main Message</span></p>
+        </div>
+
+        <!-- Relationship Flags Section -->
+        <div class="section">
+            <h2 style="color: #4CAF50; margin-bottom: 20px;">✅ Green Flags vs ❌ Red Flags</h2>
+            
+            <div class="image-container">
+                <img src="https://picsum.photos/seed/polygamy1/300/200.jpg" alt="Polygamy Success" class="clickable-image" data-text="Green Flag: Successful Polygamy Relationships">
+                <img src="https://picsum.photos/seed/concubinage/300/200.jpg" alt="Concubinage" class="clickable-image" data-text="Green Flag: Healthy Concubinage">
+                <img src="https://picsum.photos/seed/adultery/300/200.jpg" alt="Adultery" class="clickable-image" data-text="Red Flag: Adultery with Third Party">
+                <img src="https://picsum.photos/seed/monogamy/300/200.jpg" alt="Monogamy" class="clickable-image" data-text="Red Flag: Traditional Monogamy">
+                <img src="https://picsum.photos/seed/bigamy/300/200.jpg" alt="Bigamy" class="clickable-image" data-text="Red Flag: Illegal Bigamy">
+            </div>
+        </div>
+
+        <!-- Timeline Section -->
+        <div class="section">
+            <h2 style="color: #FF9800; margin-bottom: 20px;">Timeline ng Paglago</h2>
+            <div class="timeline">
+                <div class="timeline-item"><span class="clickable-text" data-text="Day 1: 100 na jowa ko.">Day 1: 100 na jowa ko.</span></div>
+                <div class="timeline-item"><span class="clickable-text" data-text="Jowa ko 30k.">Jowa ko 30k.</span></div>
+                <div class="timeline-item"><span class="clickable-text" data-text="1 year = 1 million na jowa ko.">1 year = 1 million na jowa ko.</span></div>
+                <div class="timeline-item"><span class="clickable-text" data-text="50 years age 999 trillion.">50 years age 999 trillion.</span></div>
+                <div class="timeline-item"><span class="clickable-text" data-text="Gusto ko mambabae habambuhay.">Gusto ko mambabae habambuhay.</span></div>
+                <div class="timeline-item"><span class="clickable-text" data-text="Mangangalunya ako sa iba, basta walang boyfriend, single, safe, NBSB.">Mangangalunya ako sa iba, basta walang boyfriend, single, safe, NBSB.</span></div>
+                <div class="timeline-item"><span class="clickable-text" data-text="Ang akin ay akin.">Ang akin ay akin.</span></div>
+                <div class="timeline-item"><span class="clickable-text" data-text="Kung gagawin nila akong tanga, sila ang tanga. Move on kapag si ex nagselos (may third party). Gagawin ko silang tanga habambuhay!!!">Kung gagawin nila akong tanga, sila ang tanga. Move on kapag si ex nagselos (may third party). Gagawin ko silang tanga habambuhay!!!</span></div>
+            </div>
+        </div>
+
+        <!-- Summary Section -->
+        <div class="section">
+            <h2 style="color: #E91E63; margin-bottom: 20px;">Summary ng Lahat</h2>
+            <p><span class="clickable-text" data-text="Ang mensahe ay isang pagpapahayag ng paghihiganti, pagtanggi sa monogamy, at pag-angkin ng kalayaan matapos masaktan sa mga dating relasyon. Narito ang mga pangunahing punto:">Summary ng Lahat</span></p>
+            <p><span class="clickable-text" data-text="Pagmamalaki sa Dami ng Jowa: Sinisimulan sa edad 30 na may 100 jowa, tumataas nang husto hanggang trilyon-trilyon sa edad 60. Ipinagmamalaki ang bilang ng mga nakarelasyon bilang simbolo ng tagumpay.">Pagmamalaki sa Dami ng Jowa</span></p>
+            <p><span class="clickable-text" data-text="Galit sa mga Ex: Inuulit na ang mga ex ay nagkasala ng concubinage at adultery (may third party). Tinitawag silang "hayop" at nananais na "patayin" sila. Sinabi na nakamove on na para magwakas ang lahat ("break na tayo!).">Galit sa mga Ex</span></p>
+            <p><span class="clickable-text" data-text="Pagtanggi sa Monogamy/Bigamy: Tinanggihan ang monogamy (isang relasyon) at bigamy (pag-aasawang dalawa) dahil sa mga karanasan. Ipinagmamalaki ang pagiging polygamous (mahilig sa maraming relasyon).">Pagtanggi sa Monogamy/Bigamy</span></p>
+            <p><span class="clickable-text" data-text="Paninindigan sa Polygamy: Tinuturing ang polygamy bilang "mahal" at pinagsisilbihan ang maraming babae ("marami akong nanay"). Sinabi na masaya ang buhay nang walang kasal.">Paninindigan sa Polygamy</span></p>
+            <p><span class="clickable-text" data-text="Pag-angkin ng Sariling Karapatan: Paulit-ulit na sinasabi na "AKIN ANG AKIN"—hindi papayagang lokohin, magpapakatanga sa kapalit, at gagawing tanga ang mga ex habambuhay.">Pag-angkin ng Sariling Karapatan</span></p>
+            <p><span class="clickable-text" data-text="Mga Plano para sa Hinaharap: Gustong mambabae habambuhay, mangangalunya sa ibang babae (basta single, safe, at NBSB/No Boyfriend Since Birth).">Mga Plano para sa Hinaharap</span></p>
+            <p><span class="clickable-text" data-text="Pagdaragdag ng jowa nang husto: 100 sa Day 1, 30,000 sa Day 30, 1 milyon sa isang taon, at 999 trilyon sa edad 50.">Pagdaragdag ng Jowa</span></p>
+            <p><span class="clickable-text" data-text="Panunumbalik sa mga Ex: Kung ang ex ay magselos (dahil may third party), gagawin silang tanga habambuhay.">Panunumbalik sa mga Ex</span></p>
+        </div>
+
+        <!-- Audio Log -->
+        <div class="message-log" id="audioLog"></div>
+    </div>
+
+    <script>
+        // Audio simulation function
+        function simulateAudio(text) {
+            const audioIndicator = document.querySelector('.audio-indicator');
+            const log = document.getElementById('audioLog');
+            
+            // Show audio indicator
+            audioIndicator.textContent = `Playing: "${text}"`;
+            audioIndicator.classList.add('show');
+            
+            // Add to log
+            const timestamp = new Date().toLocaleTimeString();
+            log.innerHTML += `<div>[${timestamp}] Playing: ${text}</div>`;
+            log.scrollTop = log.scrollHeight;
+            
+            // Hide indicator after 2 seconds
+            setTimeout(() => {
+                audioIndicator.classList.remove('show');
+            }, 2000);
+        }
+
+        // Add click event listeners to all clickable elements
+        document.addEventListener('DOMContentLoaded', () => {
+            const clickableElements = document.querySelectorAll('.clickable-text, .clickable-image');
+            
+            clickableElements.forEach(element => {
+                element.addEventListener('click', () => {
+                    const text = element.getAttribute('data-text') || element.textContent;
+                    simulateAudio(text);
+                    
+                    // Visual feedback
+                    element.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        element.style.transform = '';
+                    }, 150);
+                });
+            });
+        });
+
+        // Initialize audio log
+        document.getElementById('audioLog').innerHTML = '<div>Welcome! Click any text or image to hear AI voices.</div>';
+    </script>
+</body>
+</html>
